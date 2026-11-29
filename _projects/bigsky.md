@@ -17,6 +17,16 @@ The BigSky MX is Strymon's flagship reverb unit and the successor to the origina
 
 In addition, I worked as the firmware architect and lead firmware engineer for this product and worked closely with the hardware team to develop the system design. It's a complex multicore MPU system that requires high performance on tight resource constraints, making the design and development quite challenging.
 
+DSP Algorithms:
+- Spring Reverb
+- Hall Reverb
+- Shimmer Reverb
+- Impulse Reverb
+- Plate Reverb
+- Room Reverb
+- Chamber Reverb
+- Ensemble Algorithm (incorporated into various reverbs)
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
     <iframe width="100%" height="480" src="https://www.youtube.com/embed/ttXJmGoOSt4?si=UY8sBLblT1J_N8jU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
